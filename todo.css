@@ -1,0 +1,104 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.buttons{
+  width: 80%;
+  margin:10px auto;
+}
+.container {
+  width: 80%;
+  margin-top: 100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.header {
+  width: 100%;
+  background-color: rgb(255, 180, 40);
+  text-align: center;
+  display: flex;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  padding: 10px 10px 30px 10px;
+}
+
+h2 {
+  padding: 10px 0;
+  color: white;
+  width: 100%;
+  font-size: 30px;
+}
+
+input {
+  height: 30px;
+  width: 70%;
+  padding: 10px;
+  outline: 0;
+  border: none;
+  margin-left: 30px;
+}
+button {
+  height: 30px;
+  width: 20%;
+  border: none;
+}
+button:hover {
+  background-color: grey;
+}
+ul {
+  max-height: 500px;
+  overflow-y: auto;
+}
+li {
+  background-color: lightgray;
+  padding: 12px 0 12px 50px;
+  position: relative;
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 40px;
+}
+ul li.done {
+  background-color: rgb(99, 99, 97);
+  color: aliceblue;
+  text-decoration: line-through;
+}
+li:hover {
+  background-color: gray;
+  cursor: pointer;
+}
+li .editBtn{
+  display: none;
+}
+li:hover .editBtn{
+display: inline-block;
+}
+li .editBtn i:hover {
+  color: rgb(15, 71, 15)
+}
+li .closeBtn { 
+  display: none;
+}
+li:hover .closeBtn {
+  display: inline-block;
+}
+li .closeBtn i:hover {
+  color: rgb(155, 10, 10);
+}
+.icons{
+  display: flex;
+  gap: 10px;
+  margin-right: 20px;
+}
+ul li.done::before {
+  content: "\002714";
+  width: 16px;
+  height: 16px;
+  color: rgb(253, 253, 254);
+  left: 25px;
+  top: 5px;
+  position: absolute;
+}
